@@ -1,0 +1,1 @@
+Summary: Provides a way to visualize the object state data using OpenCV. Upscales the image from the base 128x128 size to something more readable. Has functions to plot different shapes on the screen, and a probability heat map using the `b` variable.
