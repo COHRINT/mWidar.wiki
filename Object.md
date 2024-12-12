@@ -1,0 +1,1 @@
+Summary: Holds data about an object to be used in the DataProcessor class for filtering. Has setter and getter functions for the measurement vector, state vector, covariance matrix, etc.
