@@ -1,0 +1,1 @@
+Summary: Reads in image data from a file or shared memory buffer. Has a peak finding algorithm with a customizable threshold for determining where objects might be in an image.
